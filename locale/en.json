@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session rename tool",
+    "description": "Adds one agent tool, rename_session, that renames the session the call runs in. The accepted name is written to the session log as a user title, so it survives resume and page reloads and stops automatic title generation from replacing it. Turning the bundle off removes the tool only: names already accepted stay, and renaming from the session row menu or with the rename shortcut keeps working."
+  }
+}

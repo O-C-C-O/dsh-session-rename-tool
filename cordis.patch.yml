@@ -1,0 +1,3 @@
+- insert:
+    - id: session-rename-tool
+      name: dsh-session-rename-tool
